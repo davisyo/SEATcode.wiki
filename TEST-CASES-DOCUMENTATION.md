@@ -26,5 +26,6 @@ In this section the 4 designed test cases are documented using the IEEE289 Stand
 
 * **Ouput specifications**:
     * Expected output: Error
-    * Messages: > "The input file is empty"
+    * Messages: 
+        > "The input file is empty"
 
