@@ -22,7 +22,7 @@ In this section the 4 designed test cases are documented using the IEEE289 Stand
 * **Identifier**: test_case2_emptyfile
 * **Description**: In this test case the app will be run with an empty input file
 * **Input specifications**:  
-    > 
+    > <empty_file>
 
 * **Ouput specifications**:
     * Expected output: Error
