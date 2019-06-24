@@ -1,4 +1,4 @@
-In this section the 4 designed test cases will be documented using the IEEE289 Standard:
+In this section the 4 designed test cases are documented using the IEEE289 Standard:
 
 ## TEST CASE 1
 
