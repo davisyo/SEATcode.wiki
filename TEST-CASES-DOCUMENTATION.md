@@ -34,15 +34,16 @@ In this section the 4 designed test cases are documented using the IEEE289 Stand
 * **Identifier**: test_case3_wronginstructions
 * **Description**: In this test case several non defined characters and blank spaces will be scatter among the movement strings of the rovers. The app should be able to report the invalid characters to the user and then ignore them and the blank spaces according to the design specifications.
 * **Input specifications**:  
-    > 5 5 
-    > 1 2 N 
-    > L M X L M L  66  M L M M
+    > 5 5  
+    > 1 2 N   
+    > L M X L M L  66  M L M M  
     > 3 3 E  
-    > M M R M M R M R R  QQQT  M
+    > M M R M M R M R R  QQQT  M  
+
 * **Ouput specifications**:
     * Expected output: 
-        > 1 3 N
-        > 5 1 E
+        > 1 3 N  
+        > 5 1 E  
     * Messages:
         > Detected not valid instruction: X at position: 3  
         > Detected not valid instruction: 6 at position: 7  
